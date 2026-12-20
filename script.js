@@ -21,3 +21,5 @@ if (form) {
   });
   window.addEventListener('pageshow', () => {button.disabled = false;button.textContent = 'Enviar interesse ↗';});
 }
+
+const wa=document.querySelector('.wa-float');if(wa){const t=()=>{wa.hidden=window.scrollY<window.innerHeight*0.8;};t();window.addEventListener('scroll',t,{passive:true});}
