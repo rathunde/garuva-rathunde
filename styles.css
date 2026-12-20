@@ -170,3 +170,6 @@ select option{background:var(--asphalt)}
 @media print{.top,.wa-float,form,video{display:none}.contact{background:#fff;color:var(--ink)}}
 .wa-float:hover{background:var(--sign-dark)}
 .plat .scale text{font-size:18px}
+.plat .long line{stroke:#9aa6a1;stroke-width:1.5;stroke-dasharray:none}
+.plat .long text{font-size:20px}
+.plat .bend{fill:var(--marking)}
