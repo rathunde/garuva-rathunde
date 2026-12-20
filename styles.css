@@ -13,7 +13,7 @@
   --line:#d5dad6;
   --ink:#1b2321;
   --muted:#56615c;
-  --wa:#1f8f4e;
+  --wa:#556b2f;
   --head:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
   --body:"Barlow",Arial,Helvetica,sans-serif;
   --wrap:1240px;
@@ -36,7 +36,7 @@ p+p{margin-top:.9rem}
 
 /* botões */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.3rem;font:600 1rem/1.2 var(--body);text-decoration:none;border:2px solid transparent;border-radius:4px;cursor:pointer;transition:background .15s}
-.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#18733e}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:var(--sign-dark)}
 .btn-solid{background:var(--marking);color:var(--asphalt)}.btn-solid:hover{background:#ffc94d}
 .btn-line{border-color:currentColor;color:var(--sign)}.btn-line:hover{background:var(--sign);color:#fff;border-color:var(--sign)}
 .btn.small{min-height:40px;padding:.45rem 1rem;font-size:.95rem}
@@ -168,3 +168,5 @@ select option{background:var(--asphalt)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.top,.wa-float,form,video{display:none}.contact{background:#fff;color:var(--ink)}}
+.wa-float:hover{background:var(--sign-dark)}
+.plat .scale text{font-size:18px}
